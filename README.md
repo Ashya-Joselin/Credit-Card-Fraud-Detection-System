@@ -215,12 +215,9 @@ Predict whether a transaction is fraudulent.
 
 ---
 
-## License
-
-This project is intended for educational and portfolio purposes.
-
----
-
 ## Author
 
-**Ashya J**
+Ashya J
+
+B.Tech Computer Science and Engineering (AI & Robotics)
+Vellore Institute of Technology, Chennai
